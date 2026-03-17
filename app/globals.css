@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer utilities {
+  .gradient-text-green { @apply bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-teal-400; }
+}
+::selection { background: rgba(16, 185, 129, 0.3); }
