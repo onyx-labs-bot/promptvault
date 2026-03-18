@@ -22,15 +22,14 @@ export async function POST(req: NextRequest) {
       // File doesn't exist yet
     }
 
-    // Dedupe
-    if (entries.some((e) => e.email === email)) {
-      return NextResponse.json({ message: "Already on the list!" });
+    if (entries.some((e) => e.email === email && e.product === product)) {
+      return NextResponse.json({ message: "Already registered!" });
     }
 
-    entries.push({ email, product: product || "agentkit", date: new Date().toISOString() });
+    entries.push({ email, product: product || "general", date: new Date().toISOString() });
     await fs.writeFile(filePath, JSON.stringify(entries, null, 2));
 
-    return NextResponse.json({ message: "Added to waitlist!" });
+    return NextResponse.json({ message: "Success!" });
   } catch {
     return NextResponse.json({ error: "Server error" }, { status: 500 });
   }
