@@ -60,7 +60,7 @@ export default function Home() {
             <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
               <input type="email" placeholder="your@email.com" value={email} onChange={(e) => setEmail(e.target.value)} required className="flex-1 px-5 py-3.5 rounded-xl bg-gray-900 border border-gray-700 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 text-white placeholder-gray-500" />
               <button type="submit" disabled={loading} className="px-8 py-3.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 font-semibold transition-all disabled:opacity-50 whitespace-nowrap">
-                {loading ? "Joining..." : "Get Access — $19"}
+                {loading ? "Joining..." : "Get Access — $9"}
               </button>
             </form>
           ) : (
@@ -107,7 +107,7 @@ export default function Home() {
       <section className="max-w-5xl mx-auto px-6 py-24 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">One Price. All Prompts.</h2>
         <div className="max-w-sm mx-auto p-8 rounded-2xl bg-gradient-to-b from-gray-900 to-gray-900/50 border border-emerald-500/30 mt-12">
-          <div className="text-5xl font-bold mb-2">$19</div>
+          <div className="text-5xl font-bold mb-2">$9</div>
           <p className="text-gray-400 mb-8">one-time</p>
           <ul className="text-left space-y-3 mb-8">
             {["500+ tested prompts", "6 categories", "Weekly new additions", "Copy-paste ready", "Model-agnostic", "Lifetime access"].map((item, i) => (
@@ -139,3 +139,4 @@ export default function Home() {
     </main>
   );
 }
+
